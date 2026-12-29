@@ -4,7 +4,7 @@
   "task": "Annotation",
   "subtask": "Activity prediction",
   "status": "extracted",
-  "caveat": "Labels of 11 outputs pool many ChEMBL assays on different E. coli strains, cut at 10 umol/L, 50 % or 20 mm. In chembl_dose_response_3 and chembl_single_point_5, 322 and 66 negatives come from other E. coli assays. 25 structures have both labels. consensus_score has no data of its own.",
+  "caveat": "Labels of 11 outputs pool many ChEMBL assays on different E. coli strains, cut at 10 umol/L, 50 % or 20 mm. About 1,800 compounds are active in one file and inactive in another. In chembl_dose_response_3 and chembl_single_point_5, 322 and 66 negatives come from other E. coli assays.",
   "licence_note": "The chembl_* outputs use measurements and structures from ChEMBL 36, which Ersilia curated, pooled and binarised; pubchem_aid1053175 uses PubChem AID 1053175. Only chembl_dose_response_3 and chembl_single_point_5 mix both sources, through their added negatives. The licence value is the one of the October 2026 record, the same for all files.",
   "label_origin": "measured",
   "negatives": "measured",
